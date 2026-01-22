@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Inscription</title>
+  </head>
+  <body>
+    <header>
+      <center>
+        <img
+          src="../images/logo IIT.png"
+          alt="logo IIT"
+          height="100"
+          width="150"
+        />
+      </center>
+      <h1>
+        Université Nord Américaine Privée : Institut International de
+        Technologie
+      </h1>
+      <center>
+        <img
+          src="../images/campus.jfif"
+          alt="campus"
+          height="250"
+          width="100%"
+        />
+      </center>
+      <center>
+        <nav>
+          <a href="../index.html">Actualité </a> &ensp; &ensp;
+          <a href="../pages_html/inscription.html">Inscription </a> &ensp;
+          &ensp;
+          <a href="../pages_html/galerie.html">Galerie</a>
+        </nav>
+      </center>
+      <hr />
+    </header>
+
+    <main>
+      <form>
+        <fieldset>
+          <legend>Inscription étudiant</legend>
+          <table>
+            <tr>
+              <td><label for="Nom">Nom : </label></td>
+              <td><input type="text" name="Nom" id="Nom" /></td>
+            </tr>
+            <tr>
+              <td><label for="prenom">Prenom : </label></td>
+              <td><input type="text" name="prenom" id="prenom" /></td>
+            </tr>
+            <tr>
+              <td><label for="naissance">Naissance : </label></td>
+              <td><input type="date" name="naissance" id="naissance" /></td>
+            </tr>
+            <tr>
+              <td><label for="sexe">Sexe : </label></td>
+              <td>
+                <input type="radio" name="sexe" id="masculin" />Masculin
+                <input type="radio" name="sexe" id="feminin" />Féminin
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="pays">Pays :</label></td>
+              <td>
+                <select name="pays" id="pays">
+                  <option value="Tunisie" selected>Tunisie</option>
+                  <option value="France">France</option>
+                  <option value="Allemagne">Allemagne</option>
+                  <option value="Italie">Italie</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="langue">Langue : </label></td>
+              <td>
+                <input type="checkbox" name="langue" id="ar" />Arabe
+                <br />
+                <input type="checkbox" name="langue" id="fr" />Français
+                <br />
+                <input type="checkbox" name="langue" id="en" />Anglais
+                <br />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="image">Image :</label></td>
+              <td><input type="file" name="image" id="image" /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><button>Valider</button></td>
+            </tr>
+          </table>
+        </fieldset>
+      </form>
+    </main>
+
+    <footer>
+      <hr />
+      Route Mharza Km 1.5, Sfax
+      <br />
+      Tél: +216 74 265 020
+      <br />
+      MAIL : contact.iit@iit.tn
+    </footer>
+  </body>
+</html>
